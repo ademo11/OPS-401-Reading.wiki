@@ -14,3 +14,8 @@
 # Emotional intelligence : The survey is not filliable
 
 ## Things I want to know more about: I just want to keep learning and growing
+S
+# References
+## <https://www.ted.com/talks/alain_de_botton_a_kinder_gentler_philosophy_of_success>
+## <https://www.ted.com/talks/angela_lee_duckworth_grit_the_power_of_passion_and_perseverance/no-comments>
+## <https://www.ted.com/talks/carol_dweck_the_power_of_believing_that_you_can_improve?language=en>
